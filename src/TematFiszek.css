@@ -1,0 +1,36 @@
+.tematContaniner{
+    height: 200px;
+    width: 200px;
+    border-radius: 20px;
+    margin-top: 20px;
+    border: 1px solid white;
+    background-color: grey;
+}
+.tematContaniner h2{
+    color: white;
+    text-align: center;
+    font-size: 30px;
+}
+p{
+    text-align: center;
+    color: white;
+    font-size: 16px;
+}
+#plus, #x{
+    background-color: lawngreen;
+    border: none;
+    height:30px;
+    width: 30px;
+    color: white;
+    outline: none;
+    border: 1px solid white;
+}
+
+#x{
+    background-color: crimson;
+}
+#buttonCoitnaienr{
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+}

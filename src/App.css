@@ -1,0 +1,85 @@
+body{
+background-color: rgb(64, 53, 65);
+padding-top: 2%;
+width: 100%;
+font-family: Helvetica, Arial, sans-serif;
+}
+
+.StatContainer section{
+ height: 200px;
+ width: 200px;
+ background-color: blueviolet;
+ font-size: 25px;
+ color: white;
+ text-align: center;
+ display: flex;
+ justify-content: start;
+ font-weight: bold;
+ flex-direction: column;
+ border-radius: 20px;
+ gap: 40px;
+ align-items: center;
+ border: 1px solid white;
+ box-shadow: 10px 15px 30px black  ;
+ padding-top: 10px;
+}
+
+.StatContainer section span{
+    font-size: 60px;
+    align-self: center;
+}
+.StatContainer{
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+h1{
+    color: white;
+}
+
+.inputMenu{
+    width: 90%;
+    height:40px;
+    align-items: center;
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+.inputMenu input{
+    width: 50%;
+    height: 50px;
+    background-color: blueviolet;
+    border: 1px solid white;
+    color: white;
+    box-shadow: 10px 10px 20px black;
+    font-size: 30px;
+    border-radius: 15px;
+}
+.inputMenu input::placeholder{
+    color:  white;
+}
+.inputMenu select{
+    width: 20%;
+    height: 50px;
+    background-color: blueviolet;
+    box-shadow: 10px 10px 20px black;
+    border: 1px solid white;
+    color: white;
+    font-size: 30px;
+    border-radius: 15px;
+}
+.inputMenu button{
+    width: 20%;
+    height: 50px;
+    background-color: blueviolet;
+    border: 1px solid white;
+    color: white;
+    font-size: 30px;
+    border-radius: 15px;
+    box-shadow: 10px 10px 20px black;
+}
+.inputMenu button:hover, .inputMenu select:hover, .inputMenu input:hover{
+    background-color: rgb(112, 35, 184);
+}
