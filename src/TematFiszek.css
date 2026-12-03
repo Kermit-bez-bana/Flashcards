@@ -1,36 +1,108 @@
-.tematContaniner{
-    height: 200px;
-    width: 200px;
-    border-radius: 20px;
-    margin-top: 20px;
-    border: 1px solid white;
-    background-color: grey;
-}
-.tematContaniner h2{
-    color: white;
-    text-align: center;
-    font-size: 30px;
-}
-p{
-    text-align: center;
-    color: white;
-    font-size: 16px;
-}
-#plus, #x{
-    background-color: lawngreen;
-    border: none;
-    height:30px;
-    width: 30px;
-    color: white;
-    outline: none;
-    border: 1px solid white;
+
+.topic-card {
+  background: #191923;
+  border: 1px solid #2d2d3d;
+  border-radius: 15px;
+  padding: 19px;
+  min-width: 0;
+  transition: transform .2s, border-color .2s, background .2s;
 }
 
-#x{
-    background-color: crimson;
+.topic-card:hover {
+  transform: translateY(-4px);
+  border-color: #7252b2;
+  background: #1d1b29;
 }
-#buttonCoitnaienr{
-    display: flex;
-    width: 100%;
-    justify-content: space-around;
+
+.topic-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.topic-card-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  color: #b69aff;
+  background: #30254c;
+  border-radius: 12px;
+}
+
+.topic-delete {
+  background: transparent;
+  color: #77778a;
+  border: none;
+  padding: 8px;
+  border-radius: 8px;
+  transition: .2s;
+}
+
+.topic-delete:hover {
+  background: #48262e;
+}
+
+.topic-card-category {
+  color: #aa8aff;
+  text-transform: uppercase;
+  font-size: 9px;
+  letter-spacing: 1.3px;
+  font-weight: 800;
+  margin-bottom: 7px;
+}
+
+.topic-card h3 {
+  font-family: Outfit, sans-serif;
+  color: #f0eff7;
+  font-size: 18px;
+  margin: 0 0 22px;
+  overflow-wrap: anywhere;
+}
+
+.topic-card-info {
+  display: flex;
+  justify-content: space-between;
+  color: #9696aa;
+  font-size: 11px;
+  margin-bottom: 10px;
+}
+
+.topic-card-info span:last-child {
+  color: #b99bff;
+  font-weight: 700;
+}
+
+.topic-progress {
+  height: 5px;
+  border-radius: 10px;
+  background: #30303e;
+  overflow: hidden;
+}
+
+.topic-progress div {
+  height: 100%;
+  background: linear-gradient(90deg, #8355ed, #b99aff);
+  border-radius: inherit;
+  transition: width .3s;
+}
+
+.topic-open {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-top: 19px;
+  padding: 12px 0 0;
+  border: none;
+  border-top: 1px solid #30303e;
+  background: transparent;
+  color: #b69aff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.topic-open:hover {
+  color: white;
 }
