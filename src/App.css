@@ -1,203 +1,166 @@
-
 * {
-  box-sizing: border-box;
+    box-sizing: border-box;
 }
 
 body {
-  margin: 0;
-  background: #111;
-  color: #eee;
-  font-family: Arial, sans-serif;
+    margin: 0;
+    background: #151515;
+    color: #eee;
+    font-family: Arial, sans-serif;
 }
 
-button, input {
-  font: inherit;
+button,
+input {
+    font: inherit;
 }
 
 button {
-  cursor: pointer;
+    cursor: pointer;
 }
 
 button:disabled {
-  opacity: .3;
-  cursor: not-allowed;
+    opacity: 0.4;
 }
 
 .app {
-  max-width: 700px;
-  margin: 0 auto;
-  padding: 25px 20px;
+    max-width: 700px;
+    margin: auto;
+    padding: 20px;
 }
 
 .header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  border-bottom: 1px solid #333;
-  padding-bottom: 20px;
-  margin-bottom: 35px;
-}
-
-.header h1 {
-  font-size: 27px;
-  margin: 0;
-}
-
-.header h1 span {
-  color: #a78bfa;
-}
-
-h2 {
-  font-size: 21px;
+    border-bottom: 1px solid #444;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
 }
 
 .header button,
 .form button,
 .controls button {
-  background: #a78bfa;
-  color: #111;
-  border: none;
-  border-radius: 7px;
-  padding: 11px 15px;
-  font-weight: bold;
+    background: #a78bfa;
+    border: 0;
+    padding: 10px;
+    border-radius: 5px;
+    color: black;
 }
 
 .form {
-  display: flex;
-  gap: 8px;
-  margin: 20px 0;
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
 }
 
 .form input {
-  flex: 1;
-  min-width: 0;
-  background: #202020;
-  border: 1px solid #383838;
-  color: white;
-  padding: 13px;
-  border-radius: 7px;
-  outline: none;
-}
-
-.form input:focus {
-  border-color: #a78bfa;
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    background: #252525;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 4px;
 }
 
 .topics {
-  display: flex;
-  flex-direction: column;
-  gap: 9px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
 }
 
 .topic {
-  display: flex;
-  align-items: center;
-  background: #202020;
-  border: 1px solid #333;
-  border-radius: 8px;
-  padding: 5px 12px;
+    background: #252525;
+    padding: 5px 10px;
+    border: 1px solid #444;
+    display: flex;
+    align-items: center;
 }
 
 .topic-name {
-  flex: 1;
-  background: none;
-  border: none;
-  color: white;
-  padding: 12px 0;
-  text-align: left;
-  font-weight: bold;
-  display: flex;
-  justify-content: space-between;
-  gap: 10px;
+    flex: 1;
+    background: none;
+    border: 0;
+    color: white;
+    text-align: left;
+    padding: 10px 0;
+    font-weight: bold;
 }
 
 .topic-name span {
-  color: #888;
-  font-size: 12px;
-  font-weight: normal;
+    color: #999;
+    font-size: 12px;
+    margin-left: 8px;
 }
 
 .delete {
-  background: none;
-  border: none;
-  color: #ff7777;
-  font-size: 22px;
+    background: none;
+    border: 0;
+    color: #ff7777;
+    font-size: 20px;
 }
 
 .flashcard {
-  min-height: 270px;
-  background: #202020;
-  border: 1px solid #444;
-  border-radius: 12px;
-  margin-top: 30px;
-  padding: 30px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  cursor: pointer;
-  gap: 20px;
+    background: #252525;
+    border: 1px solid #555;
+    min-height: 250px;
+    margin-top: 25px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    cursor: pointer;
 }
 
 .flashcard span {
-  color: #a78bfa;
-  font-size: 12px;
-  letter-spacing: 2px;
+    color: #a78bfa;
+    font-size: 12px;
 }
 
 .flashcard h2 {
-  font-size: 26px;
-  line-height: 1.5;
-  overflow-wrap: anywhere;
+    font-size: 24px;
+    overflow-wrap: anywhere;
 }
 
 .flashcard small {
-  color: #888;
+    color: #999;
 }
 
 .controls {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-top: 20px;
-  gap: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    gap: 8px;
 }
 
 .controls span {
-  color: #aaa;
+    color: #aaa;
 }
 
 .delete-card {
-  display: block;
-  margin: 25px auto;
-  background: none;
-  border: none;
-  color: #ff7777;
+    display: block;
+    margin: 20px auto;
+    background: none;
+    border: none;
+    color: #ff7777;
 }
 
 .empty {
-  color: #888;
-  text-align: center;
-  padding: 35px 10px;
+    color: #999;
+    text-align: center;
+    padding: 30px 10px;
 }
 
 @media (max-width: 500px) {
-  .app {
-    padding: 18px 14px;
-  }
+    .app {
+        padding: 15px;
+    }
 
-  .form {
-    flex-direction: column;
-  }
+    .form {
+        flex-direction: column;
+    }
 
-  .flashcard {
-    min-height: 230px;
-    padding: 20px;
-  }
-
-  .controls button {
-    padding: 10px;
-    font-size: 12px;
-  }
+    .flashcard {
+        min-height: 220px;
+    }
 }

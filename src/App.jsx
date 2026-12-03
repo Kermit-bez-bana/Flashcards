@@ -98,7 +98,7 @@ function App() {
   return (
     <main className="app">
       <header className="header">
-        <h1>fiszki<span>.</span></h1>
+        <h1>Fiszki - Łukasz Hebel, Kacper Kolator 5fT</h1>
         {activeTopic && (
           <button onClick={() => setActiveTopic(null)}>
             ← Tematy
@@ -141,7 +141,7 @@ function App() {
                   onClick={() => deleteTopic(item.id)}
                   aria-label="Usuń temat"
                 >
-                  ×
+                  x
                 </button>
               </div>
             ))}
