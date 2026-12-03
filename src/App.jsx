@@ -9,8 +9,8 @@ function App() {
   const [procentZrobionych, setProcentZrobionych] = useState(50);
 
 return (
-  
-  <body>
+
+  <main>
     <div className="StatContainer">
       <section id="lQuizow">Liczba tematów: <span>{liczbaTematów}</span></section>
       <section id="lPytan">Liczba pytań: <span>{liczbaPytan}</span></section>
@@ -31,7 +31,7 @@ return (
     <div className="tematyMenu">
       <Temat />
     </div>
-  </body>
+  </main>
 )
 }
 
